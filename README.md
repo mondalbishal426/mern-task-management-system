@@ -61,15 +61,16 @@ TaskFlow helps users organize their daily work, manage tasks, track progress, an
 - MongoDB Atlas
 
 
+
 ## 📸 Screenshots
 
 ### 🔐 Login Page
 
-![TaskFlow Login Page](screenshots/login.webp)
+![TaskFlow Login Page](screenshots/login.png)
 
 ### 📊 Dashboard
 
-![TaskFlow Dashboard](screenshots/dashboard.webp)
+![TaskFlow Dashboard](screenshots/dashboard.png)
 
 ## 📁 Project Structure
 
